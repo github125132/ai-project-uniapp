@@ -1,0 +1,82 @@
+page {
+  min-height: 100%;
+  background: $color-page;
+  color: $color-text;
+  font-family:
+    -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Helvetica Neue', Arial,
+    sans-serif;
+  font-size: 28rpx;
+}
+
+view,
+text {
+  box-sizing: border-box;
+}
+
+.page {
+  min-height: 100vh;
+  background: $color-page;
+}
+
+.page-safe {
+  padding: 32rpx;
+  padding-bottom: calc(32rpx + env(safe-area-inset-bottom));
+}
+
+.section {
+  margin-top: 28rpx;
+}
+
+.card {
+  border: 1rpx solid rgba(23, 138, 85, 0.08);
+  border-radius: $radius-md;
+  background: $color-white;
+  box-shadow: $shadow-card;
+}
+
+.section-title {
+  color: $color-text;
+  font-size: 32rpx;
+  font-weight: 700;
+  line-height: 44rpx;
+}
+
+.section-subtitle {
+  color: $color-text-secondary;
+  font-size: 24rpx;
+  line-height: 36rpx;
+}
+
+.muted {
+  color: $color-text-muted;
+}
+
+.status-dot {
+  width: 14rpx;
+  height: 14rpx;
+  border-radius: 50%;
+  background: $color-primary;
+}
+
+.gap-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18rpx;
+}
+
+.gap-icon-box {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 84rpx;
+  height: 84rpx;
+  border-radius: 24rpx;
+  background: $color-primary-soft;
+  color: $color-primary;
+  font-size: 34rpx;
+  font-weight: 700;
+}
+
+.wd-button.is-round {
+  border-radius: 999rpx;
+}
